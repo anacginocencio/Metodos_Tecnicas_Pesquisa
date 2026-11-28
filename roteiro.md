@@ -10,3 +10,4 @@
 - [Aula 09 - Experimentos, Estudos de Caso e Ética](documentos/aula09.md)
 - [Aula 10 - Análise de Dados](documentos/aula10.md)
 - [Aula 11 - Ferramentas de Apoio à Pesquisa](documentos/aula11.md)
+- [Aula 12 - Escrita Científica](documentos/aula12.md)
